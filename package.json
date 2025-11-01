@@ -1,0 +1,29 @@
+{
+  "name": "render-colors",
+  "version": "1.0.0",
+  "description": "Minimal logging utility for both Node.js and browser consoles, with subtle colors and smart object formatting.",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts"
+  },
+  "keywords": [
+    "console",
+    "log",
+    "browser",
+    "node",
+    "colors",
+    "typescript"
+  ],
+  "author": "izichtl",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
